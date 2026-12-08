@@ -2,8 +2,8 @@
 
 NoteNest is a native Android app (Kotlin, Jetpack Compose) that turns a study chapter into Cornell notes: cue questions, key notes and a summary. It supports UN Sustainable Development Goal 4 (Quality Education). CM3147 Native Mobile Apps coursework.
 
-- **Name:** Nijhu
-- **Student ID:** `[YOUR STUDENT ID]`
+- **Name:** Nijhu Zaman Chowdhury
+- **Student ID:** `2427918`
 - **Branch for marking:** `main`
 
 ## Documents
@@ -29,6 +29,3 @@ NoteNest is a native Android app (Kotlin, Jetpack Compose) that turns a study ch
 
 Targets API 36 (Google Play requirement from 31 August 2026).
 
-## Generative AI Declaration
-
-I used Claude (Anthropic) as a development assistant for starter code, debugging help and documentation drafts. I reviewed, tested, debugged and edited all output.

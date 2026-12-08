@@ -24,3 +24,5 @@ Patterns follow the Android Basics with Compose codelabs (AppContainer, ViewMode
 2. **Server errors treated as final.** The first version called Gemini once, so every 503 "model overloaded" reply showed an error. Testing on the emulator revealed this; the fix retries 5xx errors, falls back to other models, and logs Google's error message in debug builds.
 
 **My design choices versus AI suggestions:** I chose SDG 4 and the Cornell-notes idea I picked the NoteNest name and a neutral `com.notenest` package. 
+## Usage of Ai
+Generative Ai Antropic claude has been used to debug myy code and structure the graddle and also used to implement the Gemini API key which I was finding difficult.

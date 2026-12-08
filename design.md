@@ -2,7 +2,7 @@
 
 ## App Overview
 
-- **Developer:** Nijhu – Student ID: `[YOUR STUDENT ID]`
+- **Developer:** Nijhu Zaman Chowdhury – Student ID: 2427918
 - **App Title:** NoteNest
 - **Purpose:** supports UN SDG 4 (Quality Education). Students upload a chapter (e.g. O Level Physics: Electricity) and receive Cornell notes: cue questions, key notes and a summary.
 

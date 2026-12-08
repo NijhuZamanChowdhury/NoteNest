@@ -29,3 +29,6 @@ NoteNest is a native Android app (Kotlin, Jetpack Compose) that turns a study ch
 
 Targets API 36 (Google Play requirement from 31 August 2026).
 
+## Usage of Ai
+Generative Ai Antropic claude has been used to debug myy code and structure the graddle and also used to implement the Gemini API key which I was finding difficult.
+
